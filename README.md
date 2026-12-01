@@ -62,3 +62,15 @@ Traces can contain file paths, user names and command lines, so handle them as c
 | *System Activity → Processes* | Long gaps, many child processes, scripts | Logon scripts, startup apps, Intune/GPO processing (boot) |
 
 4. **Compare against a good machine** or a warm start. The difference is usually more informative than either trace alone.
+
+## Contributing
+
+This project follows the Microsoft Open Source contribution model. See [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+
+## Security
+
+Please report vulnerabilities according to [SECURITY.md](SECURITY.md), not via public issues.
+
+## License
+
+Licensed under the [MIT License](LICENSE).
